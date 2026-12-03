@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Require one reused session for remote machines: log in once, group commands, stay read-only by default and stop after one failed retry, so repeated logins do not look like an attack.
 - Require supervisor-ready work: critically check methods, evidence and results before handover, and present concise, verifiable findings with limitations and source pointers.
 
 ## 0.5.1
