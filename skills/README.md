@@ -14,6 +14,8 @@ Each link opens a `SKILL.md`. An assistant can [pick an available skill from its
 
 [Code cleanup](code-cleanup/SKILL.md) checks for dead code, avoidable complexity, duplication and inconsistencies with the project's design choices. For a named function it performs and tests a targeted refactor; for a repository it delivers a prioritised [cleanup plan](code-cleanup/cleanup-plan-template.md) without modifying the code. It complements `codebase-design` and `code-review`, rather than replacing either.
 
+[Research focus](research-focus/SKILL.md) is an optional session mode for concise, actionable research communication without losing evidence, uncertainty or scientific judgement. **By request.** Activate it by name and stop it with "stop research focus" or "normal mode". See the [behavioural evaluation cases](research-focus/eval.md).
+
 ## Scientific analysis
 
 | Skill | When to use it |
@@ -66,6 +68,8 @@ If you [install only some skills](../INSTALL.md#install-a-selection), start with
 | [writing-for-agents](writing-for-agents/SKILL.md) | Write or revise agent instructions and skills so the essential guidance is easy to find. | |
 
 ## Sources and licences
+
+- **Research focus** adapts [Ayoub Ghriss's i-have-adhd](https://github.com/ayghri/i-have-adhd) for research supervision. See its [pinned source and adaptation notes](research-focus/CREDITS.md) and [MIT licence](research-focus/LICENSE).
 
 - **Literature review** is a toolkit contribution by Lorenzo V. Mugnai. See its [MIT licence](literature-review/LICENSE).
 - **Reproduce analysis** is an original toolkit skill under the [MIT licence](reproduce-analysis/LICENSE).

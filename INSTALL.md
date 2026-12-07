@@ -47,6 +47,8 @@ Use `--client claude` for Claude Code or `--client opencode` for OpenCode. You c
 
 For technical research notes and Overleaf-ready LaTeX, add `research-report` to the `--skills` selection when you need it. It has an optional standard-library report helper; neither LaTeX nor Overleaf access is needed for the toolkit installer. [Research report workflow](skills/research-report/SKILL.md)
 
+For an optional focus mode, add `research-focus` to your skill selection. Invoke it explicitly by name in your session (for example, `/research-focus` in Claude Code, or ask to use `research-focus` in Codex or a chat that can read the skill). It does not activate automatically; say "stop research focus" to disable it. [Research focus workflow](skills/research-focus/SKILL.md)
+
 Add skills and their [companions](skills/README.md#installing-a-selection) as your work calls for them. Keep your selected rule modules in the command when adding skills. For pull requests, releases or code documentation, add the corresponding [rule modules](rules).
 
 If you already installed everything and want to switch to the smaller setup, run `--uninstall` for those clients first and follow any notes about manual configuration. Selecting skills in a new installer run keeps valid links already installed.

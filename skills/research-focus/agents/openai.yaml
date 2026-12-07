@@ -1,0 +1,5 @@
+interface:
+  display_name: "Research focus"
+  short_description: "Opt-in focused research communication"
+policy:
+  allow_implicit_invocation: false

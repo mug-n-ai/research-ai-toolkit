@@ -155,7 +155,11 @@ In clients that support skill discovery, the assistant reads the descriptions of
 
 To create your own skill, follow the [instructions in CONTRIBUTING.md](CONTRIBUTING.md#create-a-skill). They include an example `SKILL.md` and a prompt you can give an assistant.
 
-### How the pieces fit together
+### Optional research focus mode
+
+For long research sessions, explicitly request [`research-focus`](skills/research-focus/SKILL.md) to put findings, decisions, checked progress and next actions first without reducing scientific detail or changing the format of your deliverables. Say "stop research focus" to return to normal communication. The mode is session-scoped and is not activated by default.
+
+## How the pieces fit together
 
 The shared rules give the assistant guidance across research tasks. You can use the combined `AGENTS.md` or select individual modules. Claude Code can import either through `CLAUDE.md`. The assistant opens a matching `SKILL.md` when it needs one. The web chat prompt points it to individual modules and the relevant workflow.
 
