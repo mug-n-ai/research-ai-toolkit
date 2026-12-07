@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.6.0
+
 - Add `research-focus`, an opt-in session mode adapted from `i-have-adhd` for focused research communication, preserving evidence, uncertainty, user judgement and deliverable style. Include cross-client invocation settings, attribution and manual behavioural evaluation cases.
 
 ## 0.5.3
