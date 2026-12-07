@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.6.0
+
+- Add `research-focus`, an opt-in session mode adapted from `i-have-adhd` for focused research communication, preserving evidence, uncertainty, user judgement and deliverable style. Include cross-client invocation settings, attribution and manual behavioural evaluation cases.
+
 ## 0.5.3
 
 - Require one reused session for remote machines: log in once, group commands, stay read-only by default and stop after one failed retry, so repeated logins do not look like an attack.
